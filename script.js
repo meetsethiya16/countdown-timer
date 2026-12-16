@@ -1,4 +1,4 @@
-const endDate = new Date("2026-12-16T00:00:00");
+const endDate = new Date("2026-12-31T23:59:59");
 
 document.getElementById("end-date").innerText = endDate;
 const inputs = document.querySelectorAll("input");
